@@ -1,0 +1,12 @@
+Makefile
+config.h
+config.log
+config.status
+po/Makefile
+po/Makefile.in
+po/POTFILES
+src/.deps/
+src/Makefile
+src/hdhomerun_config_gui
+stamp-h1
+*.o
